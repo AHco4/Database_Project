@@ -122,12 +122,10 @@ INSERT INTO member VALUES
     (20,'Morgens','Emmeline','A','02-APR-2007',6);
 --Member Data End
 
-<<<<<<< HEAD
 
 --Events Data Start Andrew
-=======
+
 --Events Data Start 
->>>>>>> ffc8e95e230b82b8a59730ace48e860d3cc215a8
 INSERT INTO events VALUES
     ('Chess Night',3,'Saturday','19:00','357023828',35);
 INSERT INTO events VALUES
@@ -148,18 +146,4 @@ INSERT INTO events VALUES
     ('Pride GBM',6,'Monday','13:00','482058135',09);
 INSERT INTO events VALUES
     ('Anime Club GBM',7,'Saturday','23:30','692875752',99);
-<<<<<<< HEAD
---Events Data End Andrew
-
-DROP TABLE MEMBERSHIP CASCADE CONSTRAINTS;
-CREATE TABLE MEMBERSHIP (
-    StudentId  varchar2(9) not null,
-    ClubId     varchar2(9) not null,
-    primary key (StudentId, ClubId),
-    foreign key (StudentId) references MEMBER(StudentId),
-    foreign key (ClubId)    references CLUB(ClubId)
-);
-
-=======
 --Events Data End
->>>>>>> ffc8e95e230b82b8a59730ace48e860d3cc215a8

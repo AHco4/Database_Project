@@ -67,3 +67,12 @@ CREATE TABLE FUNDING (
     primary key (ClubId),
     foreign key (ClubId) references Club(ClubId)
 );
+
+DROP TABLE MEMBERSHIP CASCADE CONSTRAINTS;
+CREATE TABLE MEMBERSHIP (
+    StudentId  varchar2(9) not null,
+    ClubId     varchar2(9) not null,
+    primary key (StudentId, ClubId),
+    foreign key (StudentId) references MEMBER(StudentId),
+    foreign key (ClubId)    references CLUB(ClubId)
+);
