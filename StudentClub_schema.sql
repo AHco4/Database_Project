@@ -47,6 +47,7 @@ ALTER TABLE EBOARD
 
 DROP TABLE EVENTS CASCADE CONSTRAINTS;
 CREATE TABLE EVENTS (
+    EvenetId       varchar2(9)  not null,
     EventName      varchar2(25) not null,
     EventLocation  varchar2(9)  not null,   -- now a building ID
     EventDate      date,
@@ -76,3 +77,4 @@ CREATE TABLE MEMBERSHIP (
     foreign key (StudentId) references MEMBER(StudentId),
     foreign key (ClubId)    references CLUB(ClubId)
 );
+
