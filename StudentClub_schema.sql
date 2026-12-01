@@ -11,8 +11,8 @@ CREATE TABLE Club (
     ClubId          varchar2(9)  not null,
     ClubName        varchar2(26) not null,
     ClubType        varchar2(15),
-    ClubTime        varchar2(4),
-    ClubDay         varchar2(4)  not null,
+    ClubTime        varchar2(6) not null,
+    ClubDay         varchar2(10)  not null,
     ClubBuildingId  varchar2(9)  not null,
     constraint ClubMeetUp unique (ClubTime, ClubDay),
     primary key (ClubId),
@@ -39,8 +39,7 @@ CREATE TABLE member (
     PositionName    varchar2(15),
     primary key (StudentId),
     foreign key (SpecificClubId) references Club(ClubId),
-    foreign key (PositionName, SpecificClubId)
-        references EBOARD(Position, EBoardClubId)
+    foreign key (PositionName, SpecificClubId) references EBOARD(Position, EBoardClubId)
 );
 
 ALTER TABLE EBOARD
