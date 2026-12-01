@@ -61,3 +61,63 @@ INSERT INTO funding VALUES
 INSERT INTO funding VALUES
     ('295837311', 'Scholarship', 'Cat Cabs', 7243);
     
+
+--Building Data Start
+INSERT INTO location VALUES
+    (1,'St. Mary Hall','West Campus');
+INSERT INTO location VALUES
+    (2,'Garey Hall','West Campus');
+INSERT INTO location VALUES
+    (3,'Drosdick','Main Campus');
+INSERT INTO location VALUES
+    (4,'Bartley Hall','Main Campus');
+INSERT INTO location VALUES
+    (5,'White Hall','Main Campus');
+INSERT INTO location VALUES
+    (6,'Driscoll','Main Campus');
+INSERT INTO location VALUES
+    (7,'Mendel Hall','Main Campus');
+--Building Data End
+
+--Member Data Start
+INSERT INTO member VALUES
+    (1,'Dau','Andrew','W','10-NOV-2004',1,'President');
+INSERT INTO member VALUES
+    (2,'Richards','John','D','08-DEC-2004',2,'President');
+INSERT INTO member VALUES
+    (3,'Sake','Tim','T','20-JUN-2004',3,'President');
+INSERT INTO member VALUES
+    (4,'Wong','Jake','W','10-OCT-2004',4,'President');
+INSERT INTO member VALUES
+    (5,'Fire','Arson','V','21-NOV-2004',5,'President');
+INSERT INTO member VALUES
+    (6,'Water','Whis','W','18-DEC-2004',6,'President');
+INSERT INTO member VALUES
+    (7,'Smith','Timothy','R','16-JAN-2004',7,'President');
+INSERT INTO member VALUES
+    (8,'Kazmucha','Joan','Y','14-FEB-2004',1,'Member');
+INSERT INTO member VALUES
+    (9,'Lam','Neil','NULL','12-MAR-2004',2,'Member');
+INSERT INTO member VALUES
+    (10,'Welsch','Vladimir','J','15-JUL-2004',3,'Member');
+INSERT INTO member VALUES
+    (11,'Giffon','Mitchell','T','16-JUN-2005',4,'Member');
+INSERT INTO member VALUES
+    (12,'Dau','Mary','L','17-AUG-2005',5,'Member');
+INSERT INTO member VALUES
+    (13,'Dau','William','A','18-SEP-2005',6,'Member');
+INSERT INTO member VALUES
+    (14,'Klein','Karen','L','19-JUL-2005',7,'Member');
+INSERT INTO member VALUES
+    (15,'Deninger','Jamey','H','20-JUN-2006',1,'Member');
+INSERT INTO member VALUES
+    (16,'Hernandez','Angel','U','25-NOV-2006',2,'Vice President');
+INSERT INTO member VALUES
+    (17,'Smithson','Sam','P','28-NOV-2006',3,'Vice Presidnet');
+INSERT INTO member VALUES
+    (18,'Mason','Perry','L','30-NOV-2007',4,'Treasurer');
+INSERT INTO member VALUES
+    (19,'DeBoer','Abigail','A','03-JAN-2007',5,'Treasurer');
+INSERT INTO member VALUES
+    (20,'Morgens','Emmeline','A','02-APR-2007',6,'Secretary');
+--Member Data End
