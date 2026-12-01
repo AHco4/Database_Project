@@ -14,7 +14,7 @@ INSERT INTO location VALUES
 INSERT INTO location VALUES
     (7,'Mendel Hall','Main Campus');
 --Building Data End
-<<<<<<< Updated upstream
+
 /* CLUB 
 ClubId (Primary Key) 
 ClubName  
@@ -204,3 +204,4 @@ INSERT INTO event_hosts VALUES
 INSERT INTO event_hosts VALUES
     (10,'692875752');
 --Events Hosts Data End
+
