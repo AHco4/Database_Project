@@ -59,7 +59,7 @@ CREATE TABLE EVENTS (
     EventDate      date,
     EventTime      varchar2(6),
     Registration   number(2),
-    EventClubId    varchar2(9)  not null,
+    --EventClubId    varchar2(9)  not null,
     primary key (EventId),
     foreign key (EventLocation) references LOCATION(BuildingId),
     foreign key (EventClubId) references Club(ClubId)
