@@ -22,7 +22,7 @@ ClubType
 ClubTime – Composite Key w/ Day and Time 
 ClubBuildingID 
 */
-
+--Club Data Start
 INSERT INTO club VALUES
     ('102345832', 'Business Analytics Society', 'Academic', '17:00', 'Wednesday', 4);
 INSERT INTO club VALUES
@@ -37,7 +37,7 @@ INSERT INTO club VALUES
     ('581205129', 'Basketball', 'Sports', '17:00', 'Friday', 2);
 INSERT INTO club VALUES
     ('295837311', 'Ellipsis', 'Media', '17:00', 'Tuesday', 7);
-    
+--Club Data End
 /*
 FUNDING 
 ClubId  
@@ -45,7 +45,7 @@ Primary_Source
 Secondary_Source 
 Total 
 */
-
+--Funding Data Start
 INSERT INTO funding VALUES
     ('102345832', 'Cat Cabs', 'Scholarship', 10000);
 INSERT INTO funding VALUES
@@ -60,7 +60,7 @@ INSERT INTO funding VALUES
     ('581205129', 'Donations', 'Sponsorships', 6813);
 INSERT INTO funding VALUES
     ('295837311', 'Scholarship', 'Cat Cabs', 7243);
-    
+--Funding Data End    
 
 --Building Data Start
 INSERT INTO location VALUES
@@ -122,29 +122,7 @@ INSERT INTO member VALUES
     (20,'Morgens','Emmeline','A','02-APR-2007',6,'Secretary');
 --Member Data End
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
---Events Data Start Andrew
+--Events Data Start 
 INSERT INTO events VALUES
     ('Chess Night',3,'Saturday','19:00','357023828',35);
 INSERT INTO events VALUES
@@ -165,4 +143,4 @@ INSERT INTO events VALUES
     ('Pride GBM',6,'Monday','13:00','482058135',09);
 INSERT INTO events VALUES
     ('Anime Club GBM',7,'Saturday','23:30','692875752',99);
---Events Data End Andrew
+--Events Data End
