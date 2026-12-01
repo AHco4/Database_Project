@@ -14,7 +14,7 @@ INSERT INTO location VALUES
 INSERT INTO location VALUES
     (7,'Mendel Hall','Main Campus');
 --Building Data End
-<<<<<<< Updated upstream
+
 /* CLUB 
 ClubId (Primary Key) 
 ClubName  
@@ -181,3 +181,26 @@ INSERT INTO events VALUES
 INSERT INTO events VALUES
     (10, 'Anime Club GBM',7,'Saturday','23:30','692875752',99);
 --Events Data End
+
+--Events Hosts Data Start
+INSERT INTO event_hosts VALUES
+    (1,'357023828');
+INSERT INTO event_hosts VALUES
+    (2,'482058135');
+INSERT INTO event_hosts VALUES
+    (3,'682872063');
+INSERT INTO event_hosts VALUES
+    (4,'102345832');
+INSERT INTO event_hosts VALUES
+    (5,'581205129');
+INSERT INTO event_hosts VALUES
+    (6,'102345832');
+INSERT INTO event_hosts VALUES
+    (7,'295837311');
+INSERT INTO event_hosts VALUES
+    (8,'581205129');
+INSERT INTO event_hosts VALUES
+    (9,'482058135');
+INSERT INTO event_hosts VALUES
+    (10,'692875752');
+--Events Hosts Data End
