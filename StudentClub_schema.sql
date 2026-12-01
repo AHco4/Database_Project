@@ -10,7 +10,7 @@ DROP TABLE Club CASCADE CONSTRAINTS;
 CREATE TABLE Club (
     ClubId          varchar2(9)  not null,
     ClubName        varchar2(26) not null,
-    ClubType        varchar2(15),
+    ClubType        varchar2(20) not null,),
     ClubTime        varchar2(6) not null,
     ClubDay         varchar2(10)  not null,
     ClubBuildingId  varchar2(9)  not null,
