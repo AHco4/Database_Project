@@ -62,7 +62,7 @@ CREATE TABLE EVENTS (
     --EventClubId    varchar2(9)  not null,
     primary key (EventId),
     foreign key (EventLocation) references LOCATION(BuildingId),
-    foreign key (EventClubId) references Club(ClubId)
+    -- foreign key (EventClubId) references Club(ClubId)
 );
 
 DROP TABLE EVENT_HOSTS CASCADE CONSTRAINTS;
