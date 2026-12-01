@@ -23,19 +23,19 @@ ClubBuildingID
 */
 
 INSERT INTO club VALUES
-    ('102345832', 'Business Analytics Society', 'Academic', '17:00', 'Wednesday', )
+    ('102345832', 'Business Analytics Society', 'Academic', '17:00', 'Wednesday', 4);
 INSERT INTO club VALUES
-    ('357023828', 'Black Student Union', 'Cultural', '17:00', 'Thursday' )
+    ('357023828', 'Black Student Union', 'Cultural', '17:00', 'Thursday', 6);
 INSERT INTO club VALUES
-    ('482058135', 'VU Pride', 'Cultural', '18:00', 'Monday', )
+    ('482058135', 'VU Pride', 'Cultural', '18:00', 'Monday', 1);
 INSERT INTO club VALUES
-    ('682872063',  'Beta Theta Phi', 'Fraternity', '17:00', 'Monday', )
+    ('682872063',  'Beta Theta Phi', 'Fraternity', '17:00', 'Monday', 3);
 INSERT INTO club VALUES
-    ('692875752', 'Anime Club', 'Student Interest', '19:00', 'Friday', )
+    ('692875752', 'Anime Club', 'Student Interest', '19:00', 'Friday', 4);
 INSERT INTO club VALUES
-    ('581205129', 'Basketball', 'Sports', '17:00', 'Friday', )
+    ('581205129', 'Basketball', 'Sports', '17:00', 'Friday', 2);
 INSERT INTO club VALUES
-    ('295837311', 'Ellipsis', 'Media', '17:00', 'Tuesday', )
+    ('295837311', 'Ellipsis', 'Media', '17:00', 'Tuesday', 7);
     
 /*
 FUNDING 
@@ -45,18 +45,20 @@ Secondary_Source
 Total 
 */
 
-INSERT INTO club VALUES
-    ('102345832', 'Business Analytics Society', 'Academic', '17:00', 'Wednesday', )
-INSERT INTO club VALUES
-    ('357023828', 'Black Student Union', 'Cultural', '17:00', 'Thursday' )
-INSERT INTO club VALUES
-    ('482058135', 'VU Pride', 'Cultural', '18:00', 'Monday', )
-INSERT INTO club VALUES
-    ('682872063',  'Beta Theta Phi', 'Fraternity', '17:00', 'Monday', )
-INSERT INTO club VALUES
-    ('692875752', 'Anime Club', 'Student Interest', '19:00', 'Friday', )
-INSERT INTO club VALUES
-    ('581205129', 'Basketball', 'Sports', '17:00', 'Friday', )
-INSERT INTO club VALUES
-    ('295837311', 'Ellipsis', 'Media', '17:00', 'Tuesday', )
+INSERT INTO funding VALUES
+    ('102345832', 'Cat Cabs', 'Scholarship', 10000);
+INSERT INTO funding VALUES
+    ('357023828', 'Donations', 'Cat Cabs', 15472);
+INSERT INTO funding VALUES
+    ('482058135', 'Cat Cabs', 'Donations', 9835);
+INSERT INTO funding VALUES
+    ('682872063', 'Sponsorships', 'Donations', 21643);
+INSERT INTO funding VALUES
+    ('692875752', 'Cat Cabs', 'Donations', 3000);
+INSERT INTO funding VALUES
+    ('581205129', 'Donations', 'Sponsorships', 6813);
+INSERT INTO funding VALUES
+    ('295837311', 'Scholarship', 'Cat Cabs', 7243);
+    
+    
 
