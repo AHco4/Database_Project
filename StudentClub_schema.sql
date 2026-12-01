@@ -19,15 +19,6 @@ CREATE TABLE Club (
     foreign key (ClubBuildingId) references LOCATION(BuildingId)
 );
 
-DROP TABLE EBOARD CASCADE CONSTRAINTS;
-CREATE TABLE EBOARD (
-    Position        varchar2(15) not null,
-    EBOARDStudentId varchar2(9),
-    EBoardClubId    varchar2(9)  not null,
-    primary key (Position, EBoardClubId),
-    foreign key (EBoardClubId) references Club(ClubId)
-);
-
 DROP TABLE MEMBER CASCADE CONSTRAINTS;
 CREATE TABLE MEMBER (
     StudentId       varchar2(9)  not null,
