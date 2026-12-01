@@ -81,45 +81,45 @@ INSERT INTO location VALUES
 
 --Member Data Start
 INSERT INTO member VALUES
-    (1,'Dau','Andrew','W','10-NOV-2004',1);
+    (1,'Dau','Andrew','W','10-NOV-2004');
 INSERT INTO member VALUES
-    (2,'Richards','John','D','08-DEC-2004',2);
+    (2,'Richards','John','D','08-DEC-2004');
 INSERT INTO member VALUES
-    (3,'Sake','Tim','T','20-JUN-2004',3);
+    (3,'Sake','Tim','T','20-JUN-2004');
 INSERT INTO member VALUES
-    (4,'Wong','Jake','W','10-OCT-2004',4);
+    (4,'Wong','Jake','W','10-OCT-2004');
 INSERT INTO member VALUES
-    (5,'Fire','Arson','V','21-NOV-2004',5);
+    (5,'Fire','Arson','V','21-NOV-2004');
 INSERT INTO member VALUES
-    (6,'Water','Whis','W','18-DEC-2004',6);
+    (6,'Water','Whis','W','18-DEC-2004');
 INSERT INTO member VALUES
-    (7,'Smith','Timothy','R','16-JAN-2004',7);
+    (7,'Smith','Timothy','R','16-JAN-2004');
 INSERT INTO member VALUES
-    (8,'Kazmucha','Joan','Y','14-FEB-2004',1);
+    (8,'Kazmucha','Joan','Y','14-FEB-2004');
 INSERT INTO member VALUES
-    (9,'Lam','Neil','NULL','12-MAR-2004',2);
+    (9,'Lam','Neil','NULL','12-MAR-2004');
 INSERT INTO member VALUES
-    (10,'Welsch','Vladimir','J','15-JUL-2004',3);
+    (10,'Welsch','Vladimir','J','15-JUL-2004');
 INSERT INTO member VALUES
-    (11,'Giffon','Mitchell','T','16-JUN-2005',4);
+    (11,'Giffon','Mitchell','T','16-JUN-2005');
 INSERT INTO member VALUES
-    (12,'Dau','Mary','L','17-AUG-2005',5);
+    (12,'Dau','Mary','L','17-AUG-2005');
 INSERT INTO member VALUES
-    (13,'Dau','William','A','18-SEP-2005',6);
+    (13,'Dau','William','A','18-SEP-2005');
 INSERT INTO member VALUES
-    (14,'Klein','Karen','L','19-JUL-2005',7);
+    (14,'Klein','Karen','L','19-JUL-2005');
 INSERT INTO member VALUES
-    (15,'Deninger','Jamey','H','20-JUN-2006',1);
+    (15,'Deninger','Jamey','H','20-JUN-2006');
 INSERT INTO member VALUES
-    (16,'Hernandez','Angel','U','25-NOV-2006',2);
+    (16,'Hernandez','Angel','U','25-NOV-2006');
 INSERT INTO member VALUES
-    (17,'Smithson','Sam','P','28-NOV-2006',3);
+    (17,'Smithson','Sam','P','28-NOV-2006');
 INSERT INTO member VALUES
-    (18,'Mason','Perry','L','30-NOV-2007',4);
+    (18,'Mason','Perry','L','30-NOV-2007');
 INSERT INTO member VALUES
-    (19,'DeBoer','Abigail','A','03-JAN-2007',5);
+    (19,'DeBoer','Abigail','A','03-JAN-2007');
 INSERT INTO member VALUES
-    (20,'Morgens','Emmeline','A','02-APR-2007',6);
+    (20,'Morgens','Emmeline','A','02-APR-2007');
 --Member Data End
 
 

@@ -35,10 +35,7 @@ CREATE TABLE member (
     Lname           varchar2(15) not null,
     minit           varchar2(1),
     bdate           date,
-    SpecificClubId  varchar2(9)  not null,
-    PositionName    varchar2(15),
     primary key (StudentId),
-    foreign key (SpecificClubId) references Club(ClubId),
 );
 
 ALTER TABLE EBOARD
