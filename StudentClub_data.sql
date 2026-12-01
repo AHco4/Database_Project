@@ -81,67 +81,46 @@ INSERT INTO location VALUES
 
 --Member Data Start
 INSERT INTO member VALUES
-    (1,'Dau','Andrew','W','10-NOV-2004',1,'President');
+    (1,'Dau','Andrew','W','10-NOV-2004',1);
 INSERT INTO member VALUES
-    (2,'Richards','John','D','08-DEC-2004',2,'President');
+    (2,'Richards','John','D','08-DEC-2004',2);
 INSERT INTO member VALUES
-    (3,'Sake','Tim','T','20-JUN-2004',3,'President');
+    (3,'Sake','Tim','T','20-JUN-2004',3);
 INSERT INTO member VALUES
-    (4,'Wong','Jake','W','10-OCT-2004',4,'President');
+    (4,'Wong','Jake','W','10-OCT-2004',4);
 INSERT INTO member VALUES
-    (5,'Fire','Arson','V','21-NOV-2004',5,'President');
+    (5,'Fire','Arson','V','21-NOV-2004',5);
 INSERT INTO member VALUES
-    (6,'Water','Whis','W','18-DEC-2004',6,'President');
+    (6,'Water','Whis','W','18-DEC-2004',6);
 INSERT INTO member VALUES
-    (7,'Smith','Timothy','R','16-JAN-2004',7,'President');
+    (7,'Smith','Timothy','R','16-JAN-2004',7);
 INSERT INTO member VALUES
-    (8,'Kazmucha','Joan','Y','14-FEB-2004',1,'Member');
+    (8,'Kazmucha','Joan','Y','14-FEB-2004',1);
 INSERT INTO member VALUES
-    (9,'Lam','Neil','NULL','12-MAR-2004',2,'Member');
+    (9,'Lam','Neil','NULL','12-MAR-2004',2);
 INSERT INTO member VALUES
-    (10,'Welsch','Vladimir','J','15-JUL-2004',3,'Member');
+    (10,'Welsch','Vladimir','J','15-JUL-2004',3);
 INSERT INTO member VALUES
-    (11,'Giffon','Mitchell','T','16-JUN-2005',4,'Member');
+    (11,'Giffon','Mitchell','T','16-JUN-2005',4);
 INSERT INTO member VALUES
-    (12,'Dau','Mary','L','17-AUG-2005',5,'Member');
+    (12,'Dau','Mary','L','17-AUG-2005',5);
 INSERT INTO member VALUES
-    (13,'Dau','William','A','18-SEP-2005',6,'Member');
+    (13,'Dau','William','A','18-SEP-2005',6);
 INSERT INTO member VALUES
-    (14,'Klein','Karen','L','19-JUL-2005',7,'Member');
+    (14,'Klein','Karen','L','19-JUL-2005',7);
 INSERT INTO member VALUES
-    (15,'Deninger','Jamey','H','20-JUN-2006',1,'Member');
+    (15,'Deninger','Jamey','H','20-JUN-2006',1);
 INSERT INTO member VALUES
-    (16,'Hernandez','Angel','U','25-NOV-2006',2,'Vice President');
+    (16,'Hernandez','Angel','U','25-NOV-2006',2);
 INSERT INTO member VALUES
-    (17,'Smithson','Sam','P','28-NOV-2006',3,'Vice Presidnet');
+    (17,'Smithson','Sam','P','28-NOV-2006',3);
 INSERT INTO member VALUES
-    (18,'Mason','Perry','L','30-NOV-2007',4,'Treasurer');
+    (18,'Mason','Perry','L','30-NOV-2007',4);
 INSERT INTO member VALUES
-    (19,'DeBoer','Abigail','A','03-JAN-2007',5,'Treasurer');
+    (19,'DeBoer','Abigail','A','03-JAN-2007',5);
 INSERT INTO member VALUES
-    (20,'Morgens','Emmeline','A','02-APR-2007',6,'Secretary');
+    (20,'Morgens','Emmeline','A','02-APR-2007',6);
 --Member Data End
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 --Events Data Start Andrew
@@ -166,3 +145,13 @@ INSERT INTO events VALUES
 INSERT INTO events VALUES
     ('Anime Club GBM',7,'Saturday','23:30','692875752',99);
 --Events Data End Andrew
+
+DROP TABLE MEMBERSHIP CASCADE CONSTRAINTS;
+CREATE TABLE MEMBERSHIP (
+    StudentId  varchar2(9) not null,
+    ClubId     varchar2(9) not null,
+    primary key (StudentId, ClubId),
+    foreign key (StudentId) references MEMBER(StudentId),
+    foreign key (ClubId)    references CLUB(ClubId)
+);
+

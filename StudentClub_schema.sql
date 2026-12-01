@@ -39,7 +39,6 @@ CREATE TABLE member (
     PositionName    varchar2(15),
     primary key (StudentId),
     foreign key (SpecificClubId) references Club(ClubId),
-    foreign key (PositionName, SpecificClubId) references EBOARD(Position, EBoardClubId)
 );
 
 ALTER TABLE EBOARD
