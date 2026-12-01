@@ -122,7 +122,40 @@ INSERT INTO member VALUES
     (20,'Morgens','Emmeline','A','02-APR-2007');
 --Member Data End
 
-
+INSERT INTO membership VALUES
+    (17, '581205129');
+INSERT INTO membership VALUES
+    (8, '482058135');
+INSERT INTO membership VALUES
+    (4, '692875752');
+INSERT INTO membership VALUES
+    (1, '682872063'); 
+INSERT INTO membership VALUES
+    (4, '102345832');
+INSERT INTO membership VALUES
+    (9, '682872063'); 
+INSERT INTO membership VALUES
+    (20, '357023828');
+INSERT INTO membership VALUES
+    (10, '482058135');
+INSERT INTO membership VALUES
+    (16, '581205129');
+INSERT INTO membership VALUES
+    (19, '692875752');
+INSERT INTO membership VALUES
+    (6, '357023828');
+INSERT INTO membership VALUES
+    (3, '682872063'); 
+INSERT INTO membership VALUES
+    (2, '295837311');
+INSERT INTO membership VALUES
+    (11, '102345832');
+INSERT INTO membership VALUES
+    (15, '581205129');
+INSERT INTO membership VALUES
+    (13, '682872063'); 
+INSERT INTO membership VALUES
+    (5, '357023828');
 
 --Events Data Start Andrew
 
