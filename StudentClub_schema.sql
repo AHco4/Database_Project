@@ -14,7 +14,7 @@ CREATE TABLE Club (
     ClubTime        varchar2(6) not null,
     ClubDay         varchar2(10)  not null,
     ClubBuildingId  varchar2(9)  not null,
-    constraint ClubMeetUp unique (ClubTime, ClubDay),
+    constraint ClubMeetUp (ClubTime, ClubDay),
     primary key (ClubId),
     foreign key (ClubBuildingId) references LOCATION(BuildingId)
 );
@@ -22,20 +22,29 @@ CREATE TABLE Club (
 DROP TABLE EBOARD CASCADE CONSTRAINTS;
 CREATE TABLE EBOARD (
     Position        varchar2(15) not null,
-    EBOARDStudentId varchar2(9),          -- FK added below, after member exists
+    EBOARDStudentId varchar2(9),
     EBoardClubId    varchar2(9)  not null,
     primary key (Position, EBoardClubId),
     foreign key (EBoardClubId) references Club(ClubId)
 );
 
-DROP TABLE member CASCADE CONSTRAINTS;
-CREATE TABLE member (
+DROP TABLE MEMBER CASCADE CONSTRAINTS;
+CREATE TABLE MEMBER (
     StudentId       varchar2(9)  not null,
     fname           varchar2(15) not null,
     Lname           varchar2(15) not null,
     minit           varchar2(1),
     bdate           date,
     primary key (StudentId),
+);
+
+DROP TABLE MEMBERSHIP CASCADE CONSTRAINTS;
+CREATE TABLE MEMBERSHIP (
+    StudentId  varchar2(9) not null,
+    ClubId     varchar2(9) not null,
+    primary key (StudentId, ClubId),
+    foreign key (StudentId) references MEMBER(StudentId),
+    foreign key (ClubId)    references CLUB(ClubId)
 );
 
 ALTER TABLE EBOARD
@@ -56,6 +65,15 @@ CREATE TABLE EVENTS (
     foreign key (EventClubId) references Club(ClubId)
 );
 
+DROP TABLE EVENT_HOSTS CASCADE CONSTRAINTS;
+CREATE TABLE EVENT_HOSTS (
+    EventId  varchar2(9) not null,
+    ClubId   varchar2(9) not null,
+    primary key (EventId, ClubId),
+    foreign key (EventId) references EVENTS(EventId),
+    foreign key (ClubId)  references CLUB(ClubId)
+);
+
 DROP TABLE FUNDING CASCADE CONSTRAINTS;
 CREATE TABLE FUNDING (
     ClubId           varchar2(9)  not null,
@@ -65,22 +83,3 @@ CREATE TABLE FUNDING (
     primary key (ClubId),
     foreign key (ClubId) references Club(ClubId)
 );
-
-DROP TABLE MEMBERSHIP CASCADE CONSTRAINTS;
-CREATE TABLE MEMBERSHIP (
-    StudentId  varchar2(9) not null,
-    ClubId     varchar2(9) not null,
-    primary key (StudentId, ClubId),
-    foreign key (StudentId) references MEMBER(StudentId),
-    foreign key (ClubId)    references CLUB(ClubId)
-);
-
-DROP TABLE EVENT_HOST CASCADE CONSTRAINTS;
-CREATE TABLE EVENT_HOST (
-    EventId  varchar2(9) not null,
-    ClubId   varchar2(9) not null,
-    primary key (EventId, ClubId),
-    foreign key (EventId) references EVENTS(EventId),
-    foreign key (ClubId)  references CLUB(ClubId)
-);
-
