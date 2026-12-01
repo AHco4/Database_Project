@@ -154,7 +154,7 @@ INSERT INTO events VALUES
     ('8', 'Basketball GBM', '5', 'Sunday', '06:00', 15);
 INSERT INTO events VALUES 
     ('9', 'Pride GBM', '6', 'Monday', '13:00', 9);
-INSERT INTO events ALUES 
+INSERT INTO events VALUES 
     ('10', 'Anime Club GBM', '7', 'Saturday', '23:30', 99);
 --Events Data End
 
