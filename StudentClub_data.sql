@@ -127,23 +127,23 @@ INSERT INTO member VALUES
 
 --Events Data Start 
 INSERT INTO events VALUES
-    ('Chess Night',3,'Saturday','19:00','357023828',35);
+    (1, 'Chess Night',3,'Saturday','19:00','357023828',35);
 INSERT INTO events VALUES
-    ('Pride BBQ',4,'Friday','21:00','482058135',14);
+    (2, 'Pride BBQ',4,'Friday','21:00','482058135',14);
 INSERT INTO events VALUES
-    ('NYC Trip',5,'Monday','11:00','682872063',03);
+    (3, 'NYC Trip',5,'Monday','11:00','682872063',03);
 INSERT INTO events VALUES
-    ('Stock Analysis Night',6,'Tuesday','10:30','102345832',09);
+    (4, 'Stock Analysis Night',6,'Tuesday','10:30','102345832',09);
 INSERT INTO events VALUES
-    ('BasketBall PIG Tournament',7,'Saturday','10:00','581205129',12);
+    (5, 'BasketBall PIG Tournament',7,'Saturday','10:00','581205129',12);
 INSERT INTO events VALUES
-    ('Business Meeting',4,'Thursday','18:00','102345832',09);
+    (6, 'Business Meeting',4,'Thursday','18:00','102345832',09);
 INSERT INTO events VALUES
-    ('Ellipsis GBM',3,'Wednesday','23:00','295837311',21);
+    (7, 'Ellipsis GBM',3,'Wednesday','23:00','295837311',21);
 INSERT INTO events VALUES
-    ('Basketball GBM',5,'Sunday','06:00','581205129',15);
+    (8, 'Basketball GBM',5,'Sunday','06:00','581205129',15);
 INSERT INTO events VALUES
-    ('Pride GBM',6,'Monday','13:00','482058135',09);
+    (9, 'Pride GBM',6,'Monday','13:00','482058135',09);
 INSERT INTO events VALUES
-    ('Anime Club GBM',7,'Saturday','23:30','692875752',99);
+    (10, 'Anime Club GBM',7,'Saturday','23:30','692875752',99);
 --Events Data End
