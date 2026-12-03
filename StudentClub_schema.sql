@@ -30,14 +30,7 @@ CREATE TABLE MEMBER (
 );
 
 DROP TABLE EBOARD CASCADE CONSTRAINTS;
-CREATE TABLE EBOARD (
-    Position        varchar2(15) not null,
-    EBOARDStudentId varchar2(9),
-    EBoardClubId    varchar2(9) not null,
-    primary key (Position, EBoardClubId),
-    foreign key (EBOARDStudentId) references MEMBER(StudentId),
-    foreign key (EBoardClubId) references CLUB(ClubId)
-);
+
 
 DROP TABLE MEMBERSHIP CASCADE CONSTRAINTS;
 CREATE TABLE MEMBERSHIP (
